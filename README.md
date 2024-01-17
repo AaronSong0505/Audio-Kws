@@ -15,5 +15,6 @@ sherpa 中自定义唤醒词模型，训练数据为 wenetspeech L （10000 小�
 
 #### Clone with HTTP
 ```bash
+ git lfs install
  git clone https://www.modelscope.cn/pkufool/sherpa-onnx-kws-zipformer-wenetspeech-3.3M-2024-01-01.git
 ```

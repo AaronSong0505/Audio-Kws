@@ -54,7 +54,7 @@ def create_keyword_spotter():
         encoder=encoder_model,
         decoder=decoder_model,
         joiner=joiner_model,
-        keywords_file="./shangtai_keywords.txt",
+        keywords_file="./test_keywords.txt",
         num_threads=2,
         provider="cpu",
         keywords_score=1.0,
@@ -82,7 +82,7 @@ def main():
         "./test_wavs/6.wav"
     ]
     
-    print("Keyword spotting for '商泰'")
+    print("Keyword spotting for ~~~~")
     print("=" * 50)
     
     for wave_filename in test_files:
